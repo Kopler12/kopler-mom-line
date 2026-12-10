@@ -21,3 +21,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+# Entry ini dipilih karena kalimatnya pendek, langsung dikenali siapa pun, dan terasa jujur tanpa perlu penjelasan tambahan.
